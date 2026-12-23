@@ -311,6 +311,20 @@ h2 {
   .nav {
     display: none;
   }
+  .site-footer {
+    font-size: 0.82rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer-logo {
+    width: 22px;
+    height: 22px;
+  }
 }
 .review-header {
   display: flex;
@@ -323,4 +337,24 @@ h2 {
   flex-shrink: 0;
   white-space: nowrap;
   font-size: 0.95rem;
+}
+.footer-inner p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  min-width: 0;
+}
+
+.footer-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.credit {
+  overflow-wrap: anywhere;
 }
